@@ -1,4 +1,4 @@
-Welcome to the **Krunker UCI Client** wiki!
+Welcome to the **Krunker UCI Client** wiki!<br>
 Here you'll find tutorials on how to install / update the Client.
 
 <br>
