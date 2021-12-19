@@ -1,4 +1,3 @@
-## How to Install
 **Make sure you have installed**
 - [Node](https://nodejs.org/en/download/) v10.19.0
 - [npm](https://www.npmjs.com/) v6.14.4
