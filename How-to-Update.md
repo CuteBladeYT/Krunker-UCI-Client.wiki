@@ -1,5 +1,3 @@
-## How to Update
-
 **NOTE: On every operating system update process is (almost) the same.**
 
 1. Go to the directory where Client is located
